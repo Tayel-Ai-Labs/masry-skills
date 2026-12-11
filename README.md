@@ -74,6 +74,8 @@ Facebook posts, Instagram captions, WhatsApp to a parent, a reply to a 1-star re
 app UI text, a letter to the tax authority, Franco conversion. Each request runs with
 and without the skill; a stronger model grades both answers **blind** (shuffled as A/B).
 
+<p align="center"><img src="docs/eval.svg" alt="Flowchart: 10 real requests, run with and without the skill on Sonnet, shuffled as A/B, Opus grades blind and regex counts tells, result 30/33 with the skill vs 22/33 without" width="620"></p>
+
 | | Without | **With masry-skills** |
 |---|---:|---:|
 | Expectations met (graded blind) | 22 / 33 | **30 / 33** |
